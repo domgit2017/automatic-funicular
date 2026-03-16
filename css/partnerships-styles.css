@@ -1,0 +1,140 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background-color: #f5fce8;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: goldenrod;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.h1 {
+  font-size: 25px;
+  text-align: center;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 12px;
+  height: 30px;
+  background-color: #dff8ff;
+  vertical-align: middle;
+}
+
+.link {
+  text-decoration: none;
+  color: black;
+}
+
+.link:hover {
+  color: green;
+}
+
+.donate-button {
+  background: green;
+  border: none;
+  padding: 6px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.donate-button:hover {
+  opacity: 0.7;
+  border: solid 1px red;
+}
+
+.join-link {
+  text-decoration: none;
+  color: black;
+}
+
+/* IMAGE GRID */
+.images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 6px;
+  padding: 10px;
+}
+
+.photos {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* PARTNERSHIP BOXES */
+.middle {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 10px;
+}
+
+.visions {
+  border: 1px solid gray;
+  border-radius: 6px;
+  padding: 10px;
+  text-align: center;
+}
+
+.visions:hover {
+  opacity: 0.9;
+  border: solid 1px red;
+  background-color: rgb(253, 228, 228);
+}
+
+.vision-subheads {
+  font-size: 13px;
+}
+
+/* CONTACT BAR */
+.marquee-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.contacts {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+.contacts:hover {
+  color: green;
+}
+
+.whatsapp-logo {
+  height: 22px;
+  vertical-align: middle;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+}
+
+@media(max-width:600px) {
+  .h1 {
+    font-size: 22px;
+  }
+
+  .photos {
+    height: 200px;
+  }
+}
